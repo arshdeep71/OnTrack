@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 48" fill="none" role="img" aria-labelledby="ontrack-title">
+  <title id="ontrack-title">OnTrack</title>
+  <rect width="48" height="48" rx="12" fill="#1868DB"/>
+  <path d="M12 35V13h12l9 9h4" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="12" cy="35" r="2.7" fill="#fff"/>
+  <path d="m27 31 4 4 7-8" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="33" fill="#101214" font-family="Charlie Display, Atlassian Sans, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="27" font-weight="450" letter-spacing="-.7">OnTrack</text>
+</svg>

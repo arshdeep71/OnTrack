@@ -1,0 +1,32 @@
+[
+  {
+    "code": "01",
+    "short_name": "CSE",
+    "name": "Computer Science and Engineering",
+    "hod_candidate_employee_id": "EMP1001"
+  },
+  {
+    "code": "02",
+    "short_name": "ECE",
+    "name": "Electronics and Communication Engineering",
+    "hod_candidate_employee_id": "EMP1008"
+  },
+  {
+    "code": "03",
+    "short_name": "ME",
+    "name": "Mechanical Engineering",
+    "hod_candidate_employee_id": "EMP1015"
+  },
+  {
+    "code": "04",
+    "short_name": "CE",
+    "name": "Civil Engineering",
+    "hod_candidate_employee_id": "EMP1022"
+  },
+  {
+    "code": "05",
+    "short_name": "EE",
+    "name": "Electrical Engineering",
+    "hod_candidate_employee_id": "EMP1029"
+  }
+]

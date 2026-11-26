@@ -1,0 +1,36 @@
+﻿employee_id,name,email,phone,department,designation,role_hint,status
+EMP1001,Dr. Pallavi Pillai,pallavi.pillai@demo.ontrack.test,9669928781,CSE,Professor,HOD,not_activated
+EMP1002,Prof. Zoya Patel,zoya.patel@demo.ontrack.test,9348705094,CSE,Associate Professor,Teacher,not_activated
+EMP1003,Dr. Vikram Joshi,vikram.joshi@demo.ontrack.test,9438225230,CSE,Assistant Professor,Teacher,not_activated
+EMP1004,Dr. Esha Saxena,esha.saxena@demo.ontrack.test,9575447204,CSE,Assistant Professor,Teacher,not_activated
+EMP1005,Prof. Meera Kumar,meera.kumar@demo.ontrack.test,9219365682,CSE,Assistant Professor,Teacher,not_activated
+EMP1006,Dr. Amrita Bose,amrita.bose@demo.ontrack.test,9764476285,CSE,Associate Professor,Teacher,not_activated
+EMP1007,Prof. Kiran Pawar,kiran.pawar@demo.ontrack.test,9275029301,CSE,Assistant Professor,Teacher,not_activated
+EMP1008,Prof. Gurpreet Kaur,gurpreet.kaur@demo.ontrack.test,9317962394,ECE,Professor,HOD,not_activated
+EMP1009,Prof. Aanya Iyengar,aanya.iyengar@demo.ontrack.test,9363997694,ECE,Associate Professor,Teacher,not_activated
+EMP1010,Dr. Arshdeep Kapoor,arshdeep.kapoor@demo.ontrack.test,9668535518,ECE,Assistant Professor,Teacher,not_activated
+EMP1011,Prof. Varun Shetty,varun.shetty@demo.ontrack.test,9432461477,ECE,Assistant Professor,Teacher,not_activated
+EMP1012,Prof. Navya Patel,navya.patel@demo.ontrack.test,9761283522,ECE,Associate Professor,Teacher,not_activated
+EMP1013,Dr. Pranav Kapoor,pranav.kapoor@demo.ontrack.test,9571722841,ECE,Associate Professor,Teacher,not_activated
+EMP1014,Dr. Rohan Tiwari,rohan.tiwari@demo.ontrack.test,9451012919,ECE,Assistant Professor,Teacher,not_activated
+EMP1015,Prof. Divya Chatterjee,divya.chatterjee@demo.ontrack.test,9124525433,ME,Professor,HOD,not_activated
+EMP1016,Prof. Pallavi Mukherjee,pallavi.mukherjee@demo.ontrack.test,9427321573,ME,Associate Professor,Teacher,not_activated
+EMP1017,Prof. Harleen Joshi,harleen.joshi@demo.ontrack.test,9189452534,ME,Assistant Professor,Teacher,not_activated
+EMP1018,Dr. Zoya Kulkarni,zoya.kulkarni@demo.ontrack.test,9227455158,ME,Assistant Professor,Teacher,not_activated
+EMP1019,Dr. Devika Tiwari,devika.tiwari@demo.ontrack.test,9413429883,ME,Assistant Professor,Teacher,not_activated
+EMP1020,Dr. Aanya Pillai,aanya.pillai@demo.ontrack.test,9478512121,ME,Assistant Professor,Teacher,not_activated
+EMP1021,Prof. Navya Tiwari,navya.tiwari@demo.ontrack.test,9295390059,ME,Associate Professor,Teacher,not_activated
+EMP1022,Dr. Aarav Das,aarav.das@demo.ontrack.test,9676138392,CE,Professor,HOD,not_activated
+EMP1023,Dr. Rahul Chopra,rahul.chopra@demo.ontrack.test,9836159607,CE,Assistant Professor,Teacher,not_activated
+EMP1024,Prof. Divya Malhotra,divya.malhotra@demo.ontrack.test,9237184443,CE,Associate Professor,Teacher,not_activated
+EMP1025,Prof. Aniket Kapoor,aniket.kapoor@demo.ontrack.test,9891761930,CE,Associate Professor,Teacher,not_activated
+EMP1026,Prof. Akhil Kaur,akhil.kaur@demo.ontrack.test,9875422255,CE,Associate Professor,Teacher,not_activated
+EMP1027,Dr. Sanjay Gill,sanjay.gill@demo.ontrack.test,9866725928,CE,Assistant Professor,Teacher,not_activated
+EMP1028,Dr. Charan Hegde,charan.hegde@demo.ontrack.test,9570158921,CE,Associate Professor,Teacher,not_activated
+EMP1029,Prof. Amrita Krishnan,amrita.krishnan@demo.ontrack.test,9281711811,EE,Professor,HOD,not_activated
+EMP1030,Dr. Karan Deshmukh,karan.deshmukh@demo.ontrack.test,9031365017,EE,Assistant Professor,Teacher,not_activated
+EMP1031,Prof. Rahul Saxena,rahul.saxena@demo.ontrack.test,9019124996,EE,Assistant Professor,Teacher,not_activated
+EMP1032,Dr. Kiran Joshi,kiran.joshi@demo.ontrack.test,9863566053,EE,Assistant Professor,Teacher,not_activated
+EMP1033,Prof. Aniket Chawla,aniket.chawla@demo.ontrack.test,9506760077,EE,Associate Professor,Teacher,not_activated
+EMP1034,Dr. Aniket Chopra,aniket.chopra@demo.ontrack.test,9518849562,EE,Associate Professor,Teacher,not_activated
+EMP1035,Dr. Ishita Pawar,ishita.pawar@demo.ontrack.test,9000002647,EE,Assistant Professor,Teacher,not_activated

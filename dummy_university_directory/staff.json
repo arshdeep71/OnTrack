@@ -1,0 +1,352 @@
+[
+  {
+    "employee_id": "EMP1001",
+    "name": "Dr. Pallavi Pillai",
+    "email": "pallavi.pillai@demo.ontrack.test",
+    "phone": "9669928781",
+    "department": "CSE",
+    "designation": "Professor",
+    "role_hint": "HOD",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1002",
+    "name": "Prof. Zoya Patel",
+    "email": "zoya.patel@demo.ontrack.test",
+    "phone": "9348705094",
+    "department": "CSE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1003",
+    "name": "Dr. Vikram Joshi",
+    "email": "vikram.joshi@demo.ontrack.test",
+    "phone": "9438225230",
+    "department": "CSE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1004",
+    "name": "Dr. Esha Saxena",
+    "email": "esha.saxena@demo.ontrack.test",
+    "phone": "9575447204",
+    "department": "CSE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1005",
+    "name": "Prof. Meera Kumar",
+    "email": "meera.kumar@demo.ontrack.test",
+    "phone": "9219365682",
+    "department": "CSE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1006",
+    "name": "Dr. Amrita Bose",
+    "email": "amrita.bose@demo.ontrack.test",
+    "phone": "9764476285",
+    "department": "CSE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1007",
+    "name": "Prof. Kiran Pawar",
+    "email": "kiran.pawar@demo.ontrack.test",
+    "phone": "9275029301",
+    "department": "CSE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1008",
+    "name": "Prof. Gurpreet Kaur",
+    "email": "gurpreet.kaur@demo.ontrack.test",
+    "phone": "9317962394",
+    "department": "ECE",
+    "designation": "Professor",
+    "role_hint": "HOD",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1009",
+    "name": "Prof. Aanya Iyengar",
+    "email": "aanya.iyengar@demo.ontrack.test",
+    "phone": "9363997694",
+    "department": "ECE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1010",
+    "name": "Dr. Arshdeep Kapoor",
+    "email": "arshdeep.kapoor@demo.ontrack.test",
+    "phone": "9668535518",
+    "department": "ECE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1011",
+    "name": "Prof. Varun Shetty",
+    "email": "varun.shetty@demo.ontrack.test",
+    "phone": "9432461477",
+    "department": "ECE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1012",
+    "name": "Prof. Navya Patel",
+    "email": "navya.patel@demo.ontrack.test",
+    "phone": "9761283522",
+    "department": "ECE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1013",
+    "name": "Dr. Pranav Kapoor",
+    "email": "pranav.kapoor@demo.ontrack.test",
+    "phone": "9571722841",
+    "department": "ECE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1014",
+    "name": "Dr. Rohan Tiwari",
+    "email": "rohan.tiwari@demo.ontrack.test",
+    "phone": "9451012919",
+    "department": "ECE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1015",
+    "name": "Prof. Divya Chatterjee",
+    "email": "divya.chatterjee@demo.ontrack.test",
+    "phone": "9124525433",
+    "department": "ME",
+    "designation": "Professor",
+    "role_hint": "HOD",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1016",
+    "name": "Prof. Pallavi Mukherjee",
+    "email": "pallavi.mukherjee@demo.ontrack.test",
+    "phone": "9427321573",
+    "department": "ME",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1017",
+    "name": "Prof. Harleen Joshi",
+    "email": "harleen.joshi@demo.ontrack.test",
+    "phone": "9189452534",
+    "department": "ME",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1018",
+    "name": "Dr. Zoya Kulkarni",
+    "email": "zoya.kulkarni@demo.ontrack.test",
+    "phone": "9227455158",
+    "department": "ME",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1019",
+    "name": "Dr. Devika Tiwari",
+    "email": "devika.tiwari@demo.ontrack.test",
+    "phone": "9413429883",
+    "department": "ME",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1020",
+    "name": "Dr. Aanya Pillai",
+    "email": "aanya.pillai@demo.ontrack.test",
+    "phone": "9478512121",
+    "department": "ME",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1021",
+    "name": "Prof. Navya Tiwari",
+    "email": "navya.tiwari@demo.ontrack.test",
+    "phone": "9295390059",
+    "department": "ME",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1022",
+    "name": "Dr. Aarav Das",
+    "email": "aarav.das@demo.ontrack.test",
+    "phone": "9676138392",
+    "department": "CE",
+    "designation": "Professor",
+    "role_hint": "HOD",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1023",
+    "name": "Dr. Rahul Chopra",
+    "email": "rahul.chopra@demo.ontrack.test",
+    "phone": "9836159607",
+    "department": "CE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1024",
+    "name": "Prof. Divya Malhotra",
+    "email": "divya.malhotra@demo.ontrack.test",
+    "phone": "9237184443",
+    "department": "CE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1025",
+    "name": "Prof. Aniket Kapoor",
+    "email": "aniket.kapoor@demo.ontrack.test",
+    "phone": "9891761930",
+    "department": "CE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1026",
+    "name": "Prof. Akhil Kaur",
+    "email": "akhil.kaur@demo.ontrack.test",
+    "phone": "9875422255",
+    "department": "CE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1027",
+    "name": "Dr. Sanjay Gill",
+    "email": "sanjay.gill@demo.ontrack.test",
+    "phone": "9866725928",
+    "department": "CE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1028",
+    "name": "Dr. Charan Hegde",
+    "email": "charan.hegde@demo.ontrack.test",
+    "phone": "9570158921",
+    "department": "CE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1029",
+    "name": "Prof. Amrita Krishnan",
+    "email": "amrita.krishnan@demo.ontrack.test",
+    "phone": "9281711811",
+    "department": "EE",
+    "designation": "Professor",
+    "role_hint": "HOD",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1030",
+    "name": "Dr. Karan Deshmukh",
+    "email": "karan.deshmukh@demo.ontrack.test",
+    "phone": "9031365017",
+    "department": "EE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1031",
+    "name": "Prof. Rahul Saxena",
+    "email": "rahul.saxena@demo.ontrack.test",
+    "phone": "9019124996",
+    "department": "EE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1032",
+    "name": "Dr. Kiran Joshi",
+    "email": "kiran.joshi@demo.ontrack.test",
+    "phone": "9863566053",
+    "department": "EE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1033",
+    "name": "Prof. Aniket Chawla",
+    "email": "aniket.chawla@demo.ontrack.test",
+    "phone": "9506760077",
+    "department": "EE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1034",
+    "name": "Dr. Aniket Chopra",
+    "email": "aniket.chopra@demo.ontrack.test",
+    "phone": "9518849562",
+    "department": "EE",
+    "designation": "Associate Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  },
+  {
+    "employee_id": "EMP1035",
+    "name": "Dr. Ishita Pawar",
+    "email": "ishita.pawar@demo.ontrack.test",
+    "phone": "9000002647",
+    "department": "EE",
+    "designation": "Assistant Professor",
+    "role_hint": "Teacher",
+    "status": "not_activated"
+  }
+]

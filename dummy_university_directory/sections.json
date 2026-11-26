@@ -1,0 +1,146 @@
+[
+  {
+    "section_id": "CSE-A-2022",
+    "department": "CSE",
+    "section": "A",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1003",
+    "strength": 70
+  },
+  {
+    "section_id": "CSE-B-2022",
+    "department": "CSE",
+    "section": "B",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1007",
+    "strength": 70
+  },
+  {
+    "section_id": "CSE-C-2022",
+    "department": "CSE",
+    "section": "C",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1004",
+    "strength": 70
+  },
+  {
+    "section_id": "CSE-D-2022",
+    "department": "CSE",
+    "section": "D",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1005",
+    "strength": 70
+  },
+  {
+    "section_id": "ECE-A-2022",
+    "department": "ECE",
+    "section": "A",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1013",
+    "strength": 70
+  },
+  {
+    "section_id": "ECE-B-2022",
+    "department": "ECE",
+    "section": "B",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1011",
+    "strength": 70
+  },
+  {
+    "section_id": "ECE-C-2022",
+    "department": "ECE",
+    "section": "C",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1012",
+    "strength": 70
+  },
+  {
+    "section_id": "ME-A-2022",
+    "department": "ME",
+    "section": "A",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1018",
+    "strength": 70
+  },
+  {
+    "section_id": "ME-B-2022",
+    "department": "ME",
+    "section": "B",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1017",
+    "strength": 70
+  },
+  {
+    "section_id": "ME-C-2022",
+    "department": "ME",
+    "section": "C",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1021",
+    "strength": 70
+  },
+  {
+    "section_id": "CE-A-2022",
+    "department": "CE",
+    "section": "A",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1028",
+    "strength": 70
+  },
+  {
+    "section_id": "CE-B-2022",
+    "department": "CE",
+    "section": "B",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1023",
+    "strength": 70
+  },
+  {
+    "section_id": "CE-C-2022",
+    "department": "CE",
+    "section": "C",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1024",
+    "strength": 70
+  },
+  {
+    "section_id": "EE-A-2022",
+    "department": "EE",
+    "section": "A",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1030",
+    "strength": 70
+  },
+  {
+    "section_id": "EE-B-2022",
+    "department": "EE",
+    "section": "B",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1033",
+    "strength": 70
+  },
+  {
+    "section_id": "EE-C-2022",
+    "department": "EE",
+    "section": "C",
+    "batch_admit_year": 2022,
+    "final_year": 2026,
+    "section_teacher_employee_id": "EMP1035",
+    "strength": 70
+  }
+]

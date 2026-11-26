@@ -37,3 +37,6 @@ coverage/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Local captured pages
+pasted-page.html
